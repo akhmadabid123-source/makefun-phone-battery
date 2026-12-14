@@ -1,4 +1,8 @@
-"""One-line entry: a phone battery at 3% delivers its verdict."""
+"""One-line entry: a phone battery at 3% delivers its verdict.
+
+The owner charged every other gadget to 100%, walked past two outlets,
+and still called the battery unreliable.
+"""
 
 import os
 
